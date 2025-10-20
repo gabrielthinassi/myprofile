@@ -1,73 +1,163 @@
-# React + TypeScript + Vite
+# Portfolio Tech Lead
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um portfólio pessoal moderno e responsivo para Tech Lead, desenvolvido com React, TypeScript e Vite.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 19** - Biblioteca para interfaces de usuário
+- **TypeScript** - Superset do JavaScript com tipagem estática
+- **Vite** - Build tool rápida e moderna
+- **Tailwind CSS** - Framework CSS utilitário
+- **Framer Motion** - Biblioteca de animações
+- **Lucide React** - Ícones modernos
 
-## React Compiler
+## ✨ Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Design Responsivo** - Adaptável a todos os dispositivos
+- **Animações Suaves** - Transições e efeitos visuais elegantes
+- **Navegação Intuitiva** - Menu mobile com hambúrguer
+- **Seções Completas**:
+  - Hero com apresentação pessoal
+  - Sobre mim com estatísticas profissionais
+  - Habilidades e tecnologias
+  - Experiência profissional
+  - Educação e certificações
+  - Projetos realizados
+  - Formulário de contato
+  - Footer com links sociais
 
-## Expanding the ESLint configuration
+## 🛠️ Instalação e Execução
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Pré-requisitos
+- Node.js (versão 16 ou superior)
+- npm ou yarn
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Instalação
+```bash
+# Clone o repositório
+git clone https://github.com/gabrielthinassi/myprofile.git
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# Navegue para o diretório
+cd myprofile
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Instale as dependências
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Execução
+```bash
+# Modo desenvolvimento
+npm run dev
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+# Build para produção
+npm run build
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Preview da build
+npm run preview
 ```
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── components/          # Componentes React
+│   ├── Header.tsx      # Cabeçalho com navegação
+│   ├── Hero.tsx        # Seção principal
+│   ├── About.tsx       # Sobre mim
+│   ├── Skills.tsx      # Habilidades
+│   ├── Experience.tsx  # Experiência profissional
+│   ├── Education.tsx   # Educação e cursos
+│   ├── Projects.tsx    # Projetos
+│   ├── Contact.tsx     # Contato
+│   └── Footer.tsx      # Rodapé
+├── App.tsx             # Componente principal
+├── main.tsx           # Ponto de entrada
+└── index.css          # Estilos globais
+```
+
+## 🎨 Personalização
+
+### Cores
+As cores principais podem ser personalizadas no arquivo `tailwind.config.js`:
+
+```javascript
+colors: {
+  primary: {
+    50: '#eff6ff',
+    500: '#3b82f6',
+    600: '#2563eb',
+    // ... outras variações
+  }
+}
+```
+
+### Conteúdo
+Para personalizar o conteúdo, edite os componentes na pasta `src/components/`:
+
+- **Hero.tsx**: Nome, título, descrição e links sociais
+- **About.tsx**: Descrição pessoal e estatísticas
+- **Skills.tsx**: Tecnologias e níveis de proficiência
+- **Experience.tsx**: Histórico profissional
+- **Education.tsx**: Formação acadêmica e certificações
+- **Projects.tsx**: Projetos realizados
+- **Contact.tsx**: Informações de contato
+
+## 📱 Responsividade
+
+O portfólio é totalmente responsivo e se adapta a:
+- **Mobile**: 320px - 768px
+- **Tablet**: 768px - 1024px
+- **Desktop**: 1024px+
+
+## 🚀 Deploy
+
+### Vercel (Recomendado)
+1. Conecte seu repositório GitHub à Vercel
+2. Configure o build command: `npm run build`
+3. Configure o output directory: `dist`
+4. Deploy automático a cada push
+
+### Netlify
+1. Conecte seu repositório GitHub ao Netlify
+2. Configure o build command: `npm run build`
+3. Configure o publish directory: `dist`
+4. Deploy automático a cada push
+
+### GitHub Pages
+```bash
+# Instale o gh-pages
+npm install --save-dev gh-pages
+
+# Adicione no package.json
+"scripts": {
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist"
+}
+
+# Deploy
+npm run deploy
+```
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## 🤝 Contribuições
+
+Contribuições são bem-vindas! Sinta-se à vontade para:
+
+1. Fazer um fork do projeto
+2. Criar uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abrir um Pull Request
+
+## 📞 Contato
+
+- **Email**: joao@email.com
+- **LinkedIn**: [linkedin.com/in/joaosilva](https://linkedin.com/in/joaosilva)
+- **GitHub**: [github.com/joaosilva](https://github.com/joaosilva)
+
+---
+
+Desenvolvido com ❤️ por João Silva
